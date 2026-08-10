@@ -49,7 +49,7 @@ export default {
     "app/layout.tsx": {
       "js": [],
       "css": [
-        "/assets/index-CY_tNEvy.css"
+        "/assets/index-OpoklF3e.css"
       ]
     }
   }
